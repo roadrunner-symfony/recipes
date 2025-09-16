@@ -1,0 +1,17 @@
+{
+  "aliases": {
+    "http": "roadrunner/http-bundle"
+  },
+  "recipes": {
+    "roadrunner/http-bundle": [
+      "0.1"
+    ]
+  },
+  "branch": "master",
+  "is_contrib": false,
+  "_links": {
+    "repository": "github.com/roadrunner-symfony/recipes",
+    "origin_template": "github.com/roadrunner-symfony/recipes:main",
+    "recipe_template": "https://raw.githubusercontent.com/roadrunner-symfony/recipes/main/{package_dotted}.{version}.json"
+  }
+}

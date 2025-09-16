@@ -1,0 +1,21 @@
+{
+  "manifests": {
+    "roadrunner/http-bundle": {
+      "manifest": {
+        "bundles": {
+          "Roadrunner\\Integration\\Symfony\\Http\\RoadRunnerHttpBundle": ["all"]
+        },
+        "copy-from-package": {
+          ".rr.http.yaml": ".rr.http.yaml",
+          "roadrunner.http.yaml": "%CONFIG_DIR%/packages/roadrunner.http.yaml"
+        },
+        "post-install-output": [
+          "  * Configure the <fg=green>bundle</> in <fg=green>config/packages/roadrunner.http.yaml</>",
+          "  * Configure the <fg=green>workers</> in <fg=green>.rr.http.yaml</>",
+          "  * Configure the <fg=green>docker</> in dir <fg=green>.docker/</>"
+        ]
+      },
+      "ref": "f8ae3263b70164a3ace2d97b9a250672240cb3f4"
+    }
+  }
+}
